@@ -1,0 +1,7 @@
+Build a polished, responsive Study Planner web app named Study Planner for a student portfolio project. Use React, TypeScript, and Vite with plain CSS. Keep it frontend-only: do not require an API key, backend, login, or external service. Persist planner data in localStorage.
+
+Core task fields: title (required), subject, study date, optional start time, duration in minutes, priority (Low/Medium/High), notes, and completed status. Implement full CRUD: create a study session, view the session list, edit a session, and delete a session with a confirmation step. Allow marking a session complete/reopen. Validate required fields and show helpful inline feedback.
+
+Include a clean dashboard with a summary of total sessions, completed sessions, and upcoming sessions; a search box; filters for All, Today, Upcoming, Completed; and a subject filter. Sort sessions by date and time. Show overdue and completed states clearly. Provide a useful empty state and a visible Add Study Session action. Ensure state persists after refresh.
+
+Design: professional, warm, modern student dashboard, deep navy text, soft light background, restrained teal accent, generous spacing, responsive on phone and desktop. Use clear visual hierarchy, readable contrast, semantic HTML, accessible labels and keyboard focus. Avoid gradients, clutter, fake analytics, fabricated sample content, and decorative elements that reduce usability. Provide sensible component structure, TypeScript types, and no placeholder TODOs. Make sure the app runs with the project's existing Vite scripts.
