@@ -1,0 +1,6 @@
+{
+  "name": "Study Planner",
+  "description": "A clean, responsive study planner dashboard for organizing and tracking study sessions with local browser storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
